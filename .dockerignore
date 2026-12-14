@@ -1,0 +1,9 @@
+.env
+.venv
+venv
+data/raw
+data/chunks.jsonl
+eval
+tests
+.git
+__pycache__

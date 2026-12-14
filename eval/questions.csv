@@ -1,0 +1,3 @@
+question,expected_answer,expected_doc,expected_page
+"Example: What is the minimum clear width of an escape stair?","(copy the exact figure from the document)","(PDF file name without .pdf)","(page number)"
+"Example (should refuse): What is the capital of France?","","",""
