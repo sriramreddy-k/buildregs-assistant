@@ -7,3 +7,4 @@ data/raw/*.pdf
 data/chunks.jsonl
 data/chroma/
 .pytest_cache/
+eval/progress*.jsonl

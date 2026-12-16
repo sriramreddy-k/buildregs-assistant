@@ -43,10 +43,26 @@ def test_index_and_retrieve(tmp_path, monkeypatch):
         encoding="utf-8",
     )
     assert store.build_index(embed_fn=fake_embed) == 2
-    hits = ask.retrieve("minimum width of escape stair", k=1, embed_fn=lambda q: fake_embed([q])[0])
+    hits = ask.retrieve("minimum width of escape stair", k=1, embed_fn=lambda q: fake_embed([q])[0], mode="hybrid")
     assert hits[0]["doc"] == "ADB" and hits[0]["page"] == 3
 
 
 def test_prompt_numbers_sources():
     prompt = ask.build_prompt("q?", [{"doc": "ADB", "page": 1, "text": "x"}, {"doc": "ADM", "page": 2, "text": "y"}])
     assert "[1] (ADB, page 1)" in prompt and "[2] (ADM, page 2)" in prompt
+
+
+def test_fuse_combines_rankings_and_deduplicates_chunks():
+    vector = [
+        {"id": "a", "doc": "ADB", "page": 1, "text": "vector first"},
+        {"id": "b", "doc": "ADB", "page": 2, "text": "shared"},
+    ]
+    keyword = [
+        {"id": "b", "doc": "ADB", "page": 2, "text": "shared"},
+        {"id": "c", "doc": "ADM", "page": 3, "text": "keyword second"},
+    ]
+    combined = ask.fuse([vector, keyword], k=3)
+    assert [row["id"] for row in combined] == ["b", "a", "c"]
+    assert len({row["id"] for row in combined}) == 3
+    assert combined[0]["score"] > combined[1]["score"] > combined[2]["score"]
+
