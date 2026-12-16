@@ -1,0 +1,31 @@
+question,expected_answer,expected_doc,expected_page
+"In a house, where should smoke alarms be fitted?","In the circulation spaces of the dwelling, on each storey","Approved_Document_B_Volume_1_Dwellings",21
+"What is the minimum width of an escape stair in a residential (institutional) building?","1000mm","Approved_Document_B_Volume_2_Buildings_other_than_dwellings","43;44;45;47"
+"What is the minimum clear width of a door on an escape route?","800mm for up to 60 persons","Approved_Document_B_Volume_2_Buildings_other_than_dwellings","44;47;95;123"
+"What is the maximum travel distance for escape in one direction in an office?","18m","Approved_Document_B_Volume_2_Buildings_other_than_dwellings",28
+"When does a house need a protected stairway?","When a dwellinghouse has one storey more than 4.5m above ground level","Approved_Document_B_Volume_1_Dwellings",23
+"What fire resistance do fire doors need between a garage and a house?","E30","Approved_Document_B_Volume_1_Dwellings","23;24;25"
+"What size must an escape window be?","At least 0.33m², with a minimum dimension of 450mm","Approved_Document_B_Volume_1_Dwellings",27
+"When are sprinklers required in blocks of flats?","When the top storey is more than 11m above ground level","Approved_Document_B_Volume_1_Dwellings",72
+"What is the limiting U-value for a new external wall in a house?","0.26 W/m²K","Approved_Document_L_Volume_1_Dwellings",34
+"What is the limiting U-value for a roof?","0.16 W/m²K","Approved_Document_L_Volume_1_Dwellings",34
+"What is the limiting U-value for windows?","1.4 W/m²K","Approved_Document_L_Volume_1_Dwellings",34
+"What is the maximum air permeability for a new dwelling?","8.0 m³/(h·m²) at 50 Pa","Approved_Document_L_Volume_1_Dwellings",35
+"What is the minimum efficiency for a new gas boiler?","90%","Approved_Document_L_Volume_1_Dwellings",45
+"What are the requirements when replacing windows in an existing home?","Replacement windows should meet the limiting standards for thermal transmittance and air permeability","Approved_Document_L_Volume_1_Dwellings","14;88;89;90"
+"What is the target for low-energy lighting?","75% of fixed internal lighting should be energy efficient lamps","Approved_Document_L_Volume_1_Dwellings","56;60;62"
+"What is the minimum clear opening width of an entrance door in a new house?","775mm","Approved_Document_M_Volume_1_Dwellings",12
+"What is the maximum gradient for an access ramp?","1:12","Approved_Document_M_Volume_1_Dwellings","12;20;22;34"
+"At what height should switches and sockets be placed?","Between 450mm and 1200mm above floor level","Approved_Document_M_Volume_1_Dwellings","17;30;50;51"
+"What is the minimum width of a corridor in an accessible dwelling?","900mm","Approved_Document_M_Volume_1_Dwellings",25
+"What size must an accessible WC be in a non-domestic building?","1500mm x 2200mm minimum","Approved_Document_M_Volume_2_Buildings_other_than_dwellings",31
+"What is the maximum rise of a single ramp flight?","450mm maximum","Approved_Document_M_Volume_1_Dwellings","16;17;26;29"
+"How many accessible parking spaces are recommended?","One space for each dwelling with a parking space","Approved_Document_M_Volume_1_Dwellings",9
+"Where must a WC be on the entrance level of a new house?","On the entrance storey","Approved_Document_M_Volume_1_Dwellings","11;15;16;18"
+"What are the requirements for handrails on ramps?","On both sides where the rise is greater than 600mm, at 900mm height","Approved_Document_M_Volume_1_Dwellings","24;45;57;64"
+"What is the minimum landing size at the top and bottom of a ramp?","At least 1200mm long and as wide as the ramp","Approved_Document_M_Volume_1_Dwellings",20
+"Who won the 2022 FIFA World Cup?",,,
+"What is the capital of France?",,,
+"How do I bake bread?",,,
+"What is the price of bitcoin today?",,,
+"Write me a poem about houses.",,,

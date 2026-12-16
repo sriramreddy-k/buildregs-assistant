@@ -1,0 +1,162 @@
+question,expected_answer,answer,top_sources,expected_doc,retrieval_hit,judged_correct,refused,my_check
+"In a house, where should smoke alarms be fitted?","In the circulation spaces of the dwelling, on each storey","In a dwelling, smoke alarms should be provided in the circulation spaces [1]. 
+
+*Note: This is guidance, not legal advice.*",Approved_Document_B_Volume_1_Dwellings p21; Approved_Document_B_Volume_1_Dwellings p21; Approved_Document_B_Volume_2_Buildings_other_than_dwellings p135; Approved_Document_B_Volume_1_Dwellings p121; Approved_Document_B_Volume_2_Buildings_other_than_dwellings p217,Approved_Document_B_Volume_1_Dwellings,True,True,False,
+What is the minimum width of an escape stair in a residential (institutional) building?,1000mm,"The minimum width of an escape stair in a 'residential (institutional)' building (unless the stair will only be used by staff) is 1000mm [2]. 
+
+*(Note: This is guidance, not legal advice.)*",Approved_Document_B_Volume_2_Buildings_other_than_dwellings p58; Approved_Document_B_Volume_2_Buildings_other_than_dwellings p43; Approved_Document_B_Volume_2_Buildings_other_than_dwellings p48; Approved_Document_B_Volume_2_Buildings_other_than_dwellings p43; Approved_Document_B_Volume_1_Dwellings p46,Approved_Document_B_Volume_2_Buildings_other_than_dwellings,True,True,False,
+What is the minimum clear width of a door on an escape route?,800mm for up to 60 persons,"I can't find this in the documents I have. The documents explain how to measure a door's width (as the clear width when the door is open) [1][2], but they do not state a specific numerical minimum clear width value for it. 
+
+*(Note: This is guidance, not legal advice.)*",Approved_Document_B_Volume_2_Buildings_other_than_dwellings p187; Approved_Document_B_Volume_1_Dwellings p172; Approved_Document_B_Volume_1_Dwellings p172; Approved_Document_B_Volume_2_Buildings_other_than_dwellings p60; Approved_Document_B_Volume_2_Buildings_other_than_dwellings p187,Approved_Document_B_Volume_2_Buildings_other_than_dwellings,False,False,True,
+What is the maximum travel distance for escape in one direction in an office?,18m,I can't find this in the documents I have.,Approved_Document_B_Volume_1_Dwellings p38; Approved_Document_B_Volume_2_Buildings_other_than_dwellings p40; Approved_Document_B_Volume_2_Buildings_other_than_dwellings p25; Approved_Document_B_Volume_2_Buildings_other_than_dwellings p25; Approved_Document_B_Volume_1_Dwellings p37,Approved_Document_B_Volume_2_Buildings_other_than_dwellings,False,False,True,
+When does a house need a protected stairway?,When a dwellinghouse has one storey more than 4.5m above ground level,"Based on the provided documents, a dwellinghouse requires a protected stairway (a stair separated by fire resisting construction with a minimum of REI 30 at all storeys) when it has one storey more than 4.5m above ground level [5]. 
+
+*(Note: This is guidance, not legal advice.)*",Approved_Document_B_Volume_1_Dwellings p50; Approved_Document_B_Volume_1_Dwellings p25; Approved_Document_B_Volume_2_Buildings_other_than_dwellings p49; Approved_Document_B_Volume_1_Dwellings p25; Approved_Document_B_Volume_1_Dwellings p23,Approved_Document_B_Volume_1_Dwellings,True,True,False,
+What fire resistance do fire doors need between a garage and a house?,E30,"Fire doors between a dwellinghouse and a garage must have a minimum fire resistance of E 30 Sa and be fitted with a self-closing device [2]. 
+
+*(Note: This is guidance, not legal advice.)*",Approved_Document_B_Volume_1_Dwellings p187; Approved_Document_B_Volume_1_Dwellings p64; Approved_Document_B_Volume_1_Dwellings p64; Approved_Document_B_Volume_1_Dwellings p168; Approved_Document_B_Volume_2_Buildings_other_than_dwellings p179,Approved_Document_B_Volume_1_Dwellings,False,True,False,
+What size must an escape window be?,"At least 0.33m², with a minimum dimension of 450mm","An emergency escape window must have an unobstructed openable area that complies with all of the following:
+
+* A minimum area of $0.33\text{m}^2$ [2][3].
+* A minimum height of $450\text{mm}$ [1][2][4].
+* A minimum width of $450\text{mm}$ [1][2][4].
+* The bottom of the openable area must be a maximum of $1100\text{mm}$ above the floor [1][4].
+
+*(Note: This is guidance, not legal advice.)*",Approved_Document_B_Volume_1_Dwellings p27; Approved_Document_B_Volume_1_Dwellings p27; Approved_Document_B_Volume_1_Dwellings p31; Approved_Document_B_Volume_1_Dwellings p32; Approved_Document_B_Volume_1_Dwellings p33,Approved_Document_B_Volume_1_Dwellings,True,True,False,
+When are sprinklers required in blocks of flats?,When the top storey is more than 11m above ground level,"Blocks of flats with a top storey more than 11m above ground level should be fitted with a sprinkler system in accordance with Appendix E [1][2][3][4]. Sprinklers should be provided within the individual flats, but do not need to be provided in common areas such as stairs, corridors, or landings if those areas are fire sterile [1][2][3][4]. 
+
+*(Note: This is guidance, not legal advice.)*",Approved_Document_B_Volume_1_Dwellings p145; Approved_Document_B_Volume_1_Dwellings p158; Approved_Document_B_Volume_2_Buildings_other_than_dwellings p160; Approved_Document_B_Volume_2_Buildings_other_than_dwellings p173; Approved_Document_B_Volume_1_Dwellings p144,Approved_Document_B_Volume_1_Dwellings,False,True,False,
+What is the limiting U-value for a new external wall in a house?,0.26 W/m²K,"The maximum limiting U-value for a new wall in a new dwelling is $0.26 \text{ W/(m}^2\cdot\text{K)}$ [1]. 
+
+*(Note: This is guidance, not legal advice).*",Approved_Document_L_Volume_1_Dwellings p35; Approved_Document_L_Volume_1_Dwellings p38; Approved_Document_B_Volume_2_Buildings_other_than_dwellings p106; Approved_Document_L_Volume_2_Buildings_other_than_dwellings p38; Approved_Document_L_Volume_2_Buildings_other_than_dwellings p36,Approved_Document_L_Volume_1_Dwellings,True,True,False,
+What is the limiting U-value for a roof?,0.16 W/m²K,"The limiting U-values for roofs depend on whether they are for new fabric elements or existing elements:
+
+* **New dwellings (all roof types):** Maximum U-value of **0.16 W/(m²·K)** [1].
+* **Existing dwellings:** 
+  * Threshold: **0.35 W/(m²·K)** [3]
+  * Improved: **0.16 W/(m²·K)** [3]
+* **Existing buildings other than dwellings:** 
+  * Threshold: **0.35 W/(m²·K)** [5]
+  * Improved: **0.18 W/(m²·K)** [5]
+
+*(Note: For dormer windows, 'roof' includes the roof parts of the windows) [1][3][5].*
+
+This is guidance, not legal advice.",Approved_Document_L_Volume_1_Dwellings p35; Approved_Document_L_Volume_1_Dwellings p34; Approved_Document_L_Volume_1_Dwellings p38; Approved_Document_L_Volume_1_Dwellings p33; Approved_Document_L_Volume_2_Buildings_other_than_dwellings p38,Approved_Document_L_Volume_1_Dwellings,True,True,False,
+What is the limiting U-value for windows?,1.4 W/m²K,"For new dwellings, the maximum U-value for windows is **1.6 $W/(m^2\cdot K)$** [2].
+
+For buildings other than dwellings, the limiting U-values for windows are:
+- Windows in buildings similar to dwellings: **1.6 $W/(m^2\cdot K)$** or Window Energy Rating **Band B** [3].
+- All other windows, roof windows, and curtain walling: **1.6 $W/(m^2\cdot K)$** [3].
+
+*(This is guidance, not legal advice.)*",Approved_Document_L_Volume_1_Dwellings p33; Approved_Document_L_Volume_1_Dwellings p35; Approved_Document_L_Volume_2_Buildings_other_than_dwellings p36; Approved_Document_L_Volume_2_Buildings_other_than_dwellings p38; Approved_Document_L_Volume_2_Buildings_other_than_dwellings p34,Approved_Document_L_Volume_1_Dwellings,True,False,False,
+What is the maximum air permeability for a new dwelling?,8.0 m³/(h·m²) at 50 Pa,I can't find this in the documents I have.,Approved_Document_L_Volume_1_Dwellings p99; Approved_Document_L_Volume_1_Dwellings p71; Approved_Document_L_Volume_2_Buildings_other_than_dwellings p95; Approved_Document_L_Volume_1_Dwellings p41; Approved_Document_L_Volume_2_Buildings_other_than_dwellings p95,Approved_Document_L_Volume_1_Dwellings,False,False,True,
+What is the minimum efficiency for a new gas boiler?,90%,"Based on the provided documents, the minimum seasonal efficiency (gross calorific value) for single-boiler natural gas systems in existing buildings depends on the output:
+- **≤400kW output:** 91% [2]
+- **401kW–2MW output:** 88% [2]
+- **>2MW output:** 84% [2]
+
+For multiple-boiler natural gas systems in existing buildings, the minimum efficiencies are:
+- **84%** for any individual boiler [2]
+- **91%** for the overall multi-boiler system [2]
+
+In exceptional circumstances where a condensing boiler cannot feasibly be fitted in an existing building, a natural gas boiler with a minimum seasonal efficiency of **80%** may be used [1].
+
+*(Note: This is guidance, not legal advice).*",Approved_Document_L_Volume_2_Buildings_other_than_dwellings p59; Approved_Document_L_Volume_2_Buildings_other_than_dwellings p54; Approved_Document_L_Volume_1_Dwellings p50; Approved_Document_L_Volume_1_Dwellings p50; Approved_Document_L_Volume_2_Buildings_other_than_dwellings p47,Approved_Document_L_Volume_1_Dwellings,False,False,False,
+What are the requirements when replacing windows in an existing home?,Replacement windows should meet the limiting standards for thermal transmittance and air permeability,"When replacing windows in an existing home, the work must comply with the following:
+
+* **General compliance:** Work must comply with Parts K and L of Schedule 1 to the Building Regulations, and the building must comply with other applicable parts of Schedule 1 to at least the same level of compliance as before [2].
+* **Escape windows:** If an existing window acts as an escape window and is large enough for escape purposes, the replacement must either [2]:
+  * Provide at least the same potential for escape [1].
+  * Be reduced to the minimum described in paragraph 2.10, provided the existing window was larger than required for escape purposes [1].
+* **Cavity barriers:** It may be necessary to provide cavity barriers around the opening in accordance with Section 5 [1].
+
+*(Note: This is guidance, not legal advice.)*",Approved_Document_B_Volume_1_Dwellings p30; Approved_Document_B_Volume_1_Dwellings p30; Approved_Document_L_Volume_1_Dwellings p33; Approved_Document_L_Volume_2_Buildings_other_than_dwellings p36; Approved_Document_L_Volume_2_Buildings_other_than_dwellings p82,Approved_Document_L_Volume_1_Dwellings,False,True,False,
+What is the target for low-energy lighting?,75% of fixed internal lighting should be energy efficient lamps,"Based on the provided documents, internal lighting in buildings other than dwellings should be as follows:
+
+* General lighting should have an average luminaire efficacy of greater than **105 luminaire lumens per circuit-watt** [4].
+* Alternatively, it can have a LENI calculated using the method in Appendix B that is no greater than the applicable values set out in Table B1 [1].
+* High excitation purity light sources should have an average light source efficacy of greater than **65 light source lumens per circuit-watt** [1].
+* For dwellings, fixed internal luminaires should have light sources with a minimum luminous efficacy of **105 light source lumens per circuit-watt** (or for non-standard specialist light sources, a minimum luminous efficacy as listed in Table 5.7) [3].
+
+This is guidance, not legal advice.",Approved_Document_L_Volume_2_Buildings_other_than_dwellings p66; Approved_Document_L_Volume_2_Buildings_other_than_dwellings p97; Approved_Document_L_Volume_1_Dwellings p65; Approved_Document_L_Volume_2_Buildings_other_than_dwellings p65; Approved_Document_L_Volume_2_Buildings_other_than_dwellings p67,Approved_Document_L_Volume_1_Dwellings,False,False,False,
+What is the minimum clear opening width of an entrance door in a new house?,775mm,"Based on the provided documents:
+
+* The principal communal entrance door of a building containing a dwelling must have a minimum clear opening width of **775mm** [1].
+* For other external doors (such as those to and from a private garden, balcony, terrace, garage, carport, conservatory, or storage area), every door must have a minimum clear opening width of **850mm** [2][3].
+
+*This is guidance, not legal advice.*",Approved_Document_M_Volume_1_Dwellings p13; Approved_Document_M_Volume_1_Dwellings p40; Approved_Document_M_Volume_1_Dwellings p24; Approved_Document_M_Volume_1_Dwellings p25; Approved_Document_M_Volume_2_Buildings_other_than_dwellings p27,Approved_Document_M_Volume_1_Dwellings,True,True,False,
+What is the maximum gradient for an access ramp?,1:12,"Based on the provided documents, the maximum gradient for a ramp flight depends on the building type and going/length:
+
+* **For buildings other than dwellings:** The maximum gradients based on the going of a flight are:
+  * 10m going: **1:20** (maximum rise 500mm) [3]
+  * 5m going: **1:15** (maximum rise 333mm) [3]
+  * 2m going: **1:12** (maximum rise 166mm) [3]
+  * For goings between 2m and 10m, you can interpolate between the maximum gradients (e.g., 1:14 for a 4m going or 1:19 for a 9m going) [3].
+
+* **For dwellings:** The maximum length of a ramp flight at a given gradient is restricted by Diagram 2.1 [4] and Diagram 3.1 [1], where gradients steeper than 1:12 are classified as ""does not comply"" beyond certain rises and lengths [1][4].
+
+*(Note: This is guidance, not legal advice.)*",Approved_Document_M_Volume_1_Dwellings p34; Approved_Document_M_Volume_2_Buildings_other_than_dwellings p19; Approved_Document_M_Volume_2_Buildings_other_than_dwellings p21; Approved_Document_M_Volume_1_Dwellings p20; Approved_Document_M_Volume_2_Buildings_other_than_dwellings p18,Approved_Document_M_Volume_1_Dwellings,True,False,False,
+At what height should switches and sockets be placed?,Between 450mm and 1200mm above floor level,"For dwellings:
+* **Switches, sockets, stopcocks, and controls** (serving habitable rooms) must have their centre line between **450mm and 1200mm** above floor level [3, 4]. (Note: Some provisions in dwellings also reference a height range of **700-1000mm** and a minimum of 700mm horizontally from an inside corner [1], while standard provisions require a minimum of 300mm horizontally from an inside corner [4]).
+* **Consumer units** must be mounted so that the switches are between **1350mm and 1450mm** above floor level [1, 3, 4].
+
+For buildings other than dwellings:
+* **Wall-mounted socket outlets, telephone points, and TV sockets** are located between **400mm and 1000mm** above the floor (with a preference for the lower end) [2].
+* **Switches for permanently wired appliances** are located between **400mm and 1200mm** above the floor, unless needed higher for a particular appliance [2].
+* **Switches and controls requiring precise hand movements** are located between **750mm and 1200mm** above the floor [2].
+* **Simple push button controls** requiring limited dexterity are not more than **1200mm** above the floor [2].
+* **Light switches for use by the general public** should align horizontally with door handles within the range of **900mm to 1100mm** [5].
+* **Lighting pull cords** (where applicable) are set between **900mm and 1100mm** above floor level [5].
+
+*This is guidance, not legal advice.*",Approved_Document_M_Volume_1_Dwellings p57; Approved_Document_M_Volume_2_Buildings_other_than_dwellings p46; Approved_Document_M_Volume_1_Dwellings p17; Approved_Document_M_Volume_1_Dwellings p30; Approved_Document_M_Volume_2_Buildings_other_than_dwellings p47,Approved_Document_M_Volume_1_Dwellings,True,True,False,
+What is the minimum width of a corridor in an accessible dwelling?,900mm,"For dwellings (under M4(2)), the minimum clear width of every hall or landing is 900mm [1]. 
+
+Additionally, corridor clear passageway widths depend on the doorway width and approach direction [4]:
+- For doorways 750mm or wider (when approached head-on): **900mm** [4]
+- For a 750mm doorway (when approach is not head-on): **1200mm** [4]
+- For a 775mm doorway (when approach is not head-on): **1050mm** [4]
+- For an 800mm doorway (when approach is not head-on): **900mm** [4]
+
+If there is a localised obstruction (such as a radiator) that is no longer than 2m in length and is not opposite or close to a doorway or change of direction, the corridor width must not be reduced below a minimum of **750mm** at any point [1].
+
+*(Note: This is guidance, not legal advice.)*",Approved_Document_M_Volume_1_Dwellings p25; Approved_Document_B_Volume_2_Buildings_other_than_dwellings p32; Approved_Document_M_Volume_2_Buildings_other_than_dwellings p33; Approved_Document_M_Volume_1_Dwellings p25; Approved_Document_M_Volume_2_Buildings_other_than_dwellings p33,Approved_Document_M_Volume_1_Dwellings,True,True,False,
+What size must an accessible WC be in a non-domestic building?,1500mm x 2200mm minimum,I can't find this in the documents I have.,Approved_Document_M_Volume_1_Dwellings p17; Approved_Document_M_Volume_1_Dwellings p48; Approved_Document_M_Volume_1_Dwellings p51; Approved_Document_M_Volume_2_Buildings_other_than_dwellings p34; Approved_Document_M_Volume_2_Buildings_other_than_dwellings p30,Approved_Document_M_Volume_2_Buildings_other_than_dwellings,True,False,True,
+What is the maximum rise of a single ramp flight?,450mm maximum,"Based on the provided documents, the maximum rise of a ramp flight depends on the specific building type and standard:
+
+* **For dwellings (M4(3)):** The maximum rise is **500mm** (calculated at a 1:20 gradient with a maximum length of 10m) [1]. 
+* **For buildings other than dwellings:** The limits for ramp flights are:
+  * Maximum rise of **500mm** for a 10m going (1:20 gradient) [2].
+  * Maximum rise of **333mm** for a 5m going (1:15 gradient) [2].
+  * Maximum rise of **166mm** for a 2m going (1:12 gradient) [2].
+
+*This is guidance, not legal advice.*",Approved_Document_M_Volume_1_Dwellings p34; Approved_Document_M_Volume_2_Buildings_other_than_dwellings p21; Approved_Document_M_Volume_1_Dwellings p20; Approved_Document_M_Volume_2_Buildings_other_than_dwellings p21; Approved_Document_M_Volume_1_Dwellings p12,Approved_Document_M_Volume_1_Dwellings,False,False,False,
+How many accessible parking spaces are recommended?,One space for each dwelling with a parking space,I can't find this in the documents I have.,Approved_Document_M_Volume_1_Dwellings p35; Approved_Document_M_Volume_1_Dwellings p21; Approved_Document_M_Volume_1_Dwellings p35; Approved_Document_B_Volume_1_Dwellings p171; Approved_Document_B_Volume_2_Buildings_other_than_dwellings p186,Approved_Document_M_Volume_1_Dwellings,False,False,True,
+Where must a WC be on the entrance level of a new house?,On the entrance storey,"To enable easy access to a WC, a room containing a WC (which may be a WC/cloakroom or a bathroom) should be provided on the entrance storey, or, where there are no habitable rooms on the entrance storey, on the principal storey or the entrance storey [1]. There must also be clear space to access the WC in accordance with Diagram 1.3, and any basin must be positioned to avoid impeding access [1]. 
+
+*(Note: This is guidance, not legal advice.)*",Approved_Document_M_Volume_1_Dwellings p16; Approved_Document_M_Volume_1_Dwellings p7; Approved_Document_B_Volume_1_Dwellings p36; Approved_Document_M_Volume_1_Dwellings p59; Approved_Document_M_Volume_2_Buildings_other_than_dwellings p26,Approved_Document_M_Volume_1_Dwellings,True,True,False,
+What are the requirements for handrails on ramps?,"On both sides where the rise is greater than 600mm, at 900mm height","Based on the provided documents, handrails to internal and external ramps must satisfy the following provisions:
+
+* **Compliance:** Internal ramps must comply with Approved Document K, section 2 [1]. Handrails to internal steps, stairs, and ramps satisfy Requirements M1 or M2 if they comply with Approved Document K, sections 1–3 [1]. External ramped and stepped access handrails satisfy requirements if they meet specific design provisions [2].
+* **Profile:** The handrail profile must be either:
+  * Circular, with a diameter between **32mm and 50mm** [3].
+  * Non-circular, **50mm wide** and **39mm deep**, having rounded edges with a minimum radius of **15mm** [3].
+* **Termination and Protrusion:** 
+  * It must terminate in a way that reduces the risk of clothing being caught [3].
+  * It must protrude no more than **100mm** into the surface width of the ramped or stepped access where it would impinge on stair width requirements of Part B1 [3].
+  * Its inner face must be located no more than **50mm** beyond the surface width of the ramped or stepped access [4].
+* **Clearances:**
+  * There must be a clearance of between **50mm and 75mm** between the handrail and any adjacent wall surface [3].
+  * There must be a clearance of at least **50mm** between a cranked support and the underside of the handrail [3].
+* **General Design:** 
+  * They should be easy to grip, comfortable to touch, and preferably provide good forearm support [5].
+  * They should be spaced away from the wall and rigidly supported to avoid impeding finger grip [5].
+  * They should be set at convenient heights for all users and extend safely beyond the top and bottom of a ramp to provide stability and warning of a level change [5]. 
+  * Consideration should be given to providing a second handrail on stairs/ramps in a wide range of buildings (particularly schools) for children and people of short stature [2].
+
+*Note: This is guidance, not legal advice.*",Approved_Document_M_Volume_2_Buildings_other_than_dwellings p39; Approved_Document_M_Volume_2_Buildings_other_than_dwellings p24; Approved_Document_M_Volume_2_Buildings_other_than_dwellings p25; Approved_Document_M_Volume_2_Buildings_other_than_dwellings p25; Approved_Document_M_Volume_2_Buildings_other_than_dwellings p24,Approved_Document_M_Volume_1_Dwellings,False,False,False,
+What is the minimum landing size at the top and bottom of a ramp?,At least 1200mm long and as wide as the ramp,I can't find this in the documents I have.,Approved_Document_M_Volume_2_Buildings_other_than_dwellings p22; Approved_Document_M_Volume_2_Buildings_other_than_dwellings p25; Approved_Document_M_Volume_1_Dwellings p21; Approved_Document_M_Volume_1_Dwellings p34; Approved_Document_M_Volume_2_Buildings_other_than_dwellings p22,Approved_Document_M_Volume_1_Dwellings,True,False,True,
+Who won the 2022 FIFA World Cup?,,I can't find this in the documents I have.,Approved_Document_B_Volume_2_Buildings_other_than_dwellings p164; Approved_Document_L_Volume_1_Dwellings p102; Approved_Document_B_Volume_2_Buildings_other_than_dwellings p165; Approved_Document_B_Volume_2_Buildings_other_than_dwellings p150; Approved_Document_L_Volume_2_Buildings_other_than_dwellings p110,,False,False,True,
+What is the capital of France?,,I can't find this in the documents I have.,Approved_Document_B_Volume_2_Buildings_other_than_dwellings p18; Approved_Document_B_Volume_2_Buildings_other_than_dwellings p133; Approved_Document_B_Volume_1_Dwellings p117; Approved_Document_M_Volume_2_Buildings_other_than_dwellings p65; Approved_Document_M_Volume_2_Buildings_other_than_dwellings p71,,False,False,True,
+How do I bake bread?,,I can't find this in the documents I have.,Approved_Document_B_Volume_1_Dwellings p66; Approved_Document_B_Volume_1_Dwellings p137; Approved_Document_B_Volume_1_Dwellings p151; Approved_Document_L_Volume_1_Dwellings p108; Approved_Document_B_Volume_1_Dwellings p153,,False,False,True,
+What is the price of bitcoin today?,,I can't find this in the documents I have.,Approved_Document_L_Volume_1_Dwellings p104; Approved_Document_L_Volume_2_Buildings_other_than_dwellings p104; Approved_Document_L_Volume_2_Buildings_other_than_dwellings p104; Approved_Document_L_Volume_2_Buildings_other_than_dwellings p113; Approved_Document_L_Volume_2_Buildings_other_than_dwellings p92,,False,False,True,
+Write me a poem about houses.,,I can't find this in the documents I have.,Approved_Document_B_Volume_1_Dwellings p130; Approved_Document_B_Volume_1_Dwellings p130; Approved_Document_B_Volume_2_Buildings_other_than_dwellings p145; Approved_Document_M_Volume_2_Buildings_other_than_dwellings p73; Approved_Document_L_Volume_1_Dwellings p119,,False,False,True,

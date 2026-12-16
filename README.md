@@ -64,7 +64,7 @@ The API key is passed at run time with `--env-file`. It is never copied into the
 - [x] Gemini embeddings + Chroma vector store
 - [x] Grounded answers with citations and "can't find" fallback
 - [x] Evaluation script: retrieval hit rate, answer accuracy (LLM-as-judge) and refusal accuracy
-- [ ] 30 real evaluation questions, with results below
+- [x] Audited benchmark v2: 25 answerable questions and five refusal controls
 - [x] FastAPI endpoint with request validation
 - [x] Dockerfile
 - [ ] Deploy to Google Cloud Run
@@ -72,8 +72,22 @@ The API key is passed at run time with `--env-file`. It is never copied into the
 
 ## Results
 
-_To be added after evaluation (Week 2). Only real, measured numbers go here._
+### Audited benchmark v2
 
+The benchmark contains 25 answerable questions and five out-of-scope refusal controls. Its answer key was checked against the supplied PDF editions, with a change log and page-level evidence quotes. Text-only results exclude Q6 and Q20 from the answerable subset because their relevant information is presented in diagrams. They remain included in the full 25-question totals and are tracked as known diagram-handling limitations.
+
+| Retrieval setting | Answerable subset | Retrieval hits | LLM-judged answer accuracy |
+|---|---:|---:|---:|
+| Top 5 | All 25 | 23/25 (92.0%) | 17/25 (68.0%) |
+| Top 5 | Text-answerable 23 | 21/23 (91.3%) | 16/23 (69.6%) |
+| Top 8 | All 25 | 24/25 (96.0%) | 19/25 (76.0%) |
+| Top 8 | Text-answerable 23 | 22/23 (95.7%) | 18/23 (78.3%) |
+
+Both runs correctly refused all five out-of-scope questions (5/5, 100%). Retrieval hit rate accepts a source page within one PDF page of an audited gold page. Answer accuracy is judged by Gemini against the reference answer, so it is an automated metric and should be interpreted with the saved row-level answers and manual checks.
+
+The runs used vector retrieval, local embeddings and Gemini 2.5 Flash for answer generation and judging. The only configuration difference was TOP_K, set to 5 and 8. The repository `.env` had no TOP_K entry during these runs.
+
+The benchmark reflects the supplied PDF editions, including editions from different publication years. These measurements are specific to that corpus and are not advice on which regulations apply to a current building project. The original answer key is preserved as `eval/questions_v1_original.csv`. Pre-audit results remain in `eval/results_v1_original.csv` and the original top-5/top-8 vector runs in `eval/results_vector_top5.csv` and `eval/results_vector_top8.csv`.
 ## Disclaimer
 
 Answers are guidance only, not legal or professional advice. Always check the official documents.

@@ -1,0 +1,7 @@
+﻿run,subset,questions,retrieval_hits,retrieval_hit_pct,judged_correct,answer_accuracy_pct,correct_refusals,refusal_questions
+top5,all_answerable_25,25,23,92.0,17,68.0,,
+top5,text_answerable_23,23,21,91.3,16,69.6,,
+top5,refusal_controls,5,,,,,5,5
+top8,all_answerable_25,25,24,96.0,19,76.0,,
+top8,text_answerable_23,23,22,95.7,18,78.3,,
+top8,refusal_controls,5,,,,,5,5
