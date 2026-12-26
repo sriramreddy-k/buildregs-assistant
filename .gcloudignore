@@ -1,0 +1,12 @@
+# Files NOT uploaded when deploying with `gcloud run deploy --source .`
+# (This replaces .gitignore for deployment: data/chroma must be uploaded, secrets must not.)
+.env
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+.git/
+data/raw/
+data/chunks.jsonl
+eval/
+tests/

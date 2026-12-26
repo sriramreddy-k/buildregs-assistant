@@ -8,6 +8,21 @@ def test_health():
     assert TestClient(api.app).get("/health").json() == {"status": "ok"}
 
 
+def test_home_page_and_its_files_load():
+    client = TestClient(api.app)
+    assert "BuildRegs Assistant" in client.get("/").text
+    for name in ("style.css", "app.js", "barlow-400.woff2"):
+        assert client.get(f"/static/{name}").status_code == 200
+
+
+def test_quota_error_gives_clean_message(monkeypatch):
+    def out_of_quota(q):
+        raise SystemExit("Daily Gemini quota used up.")
+    monkeypatch.setattr(ask, "answer", out_of_quota)
+    r = TestClient(api.app).post("/ask", json={"question": "Minimum escape stair width?"})
+    assert r.status_code == 503 and "quota" not in r.text
+
+
 def test_ask_endpoint(monkeypatch):
     fake = {"answer": "1000mm [1]", "sources": [{"doc": "ADB", "page": 3, "score": 0.9, "text": "..."}]}
     monkeypatch.setattr(ask, "answer", lambda q: fake)

@@ -4,21 +4,23 @@ Ask questions about the UK Building Regulations (England) Approved Documents and
 
 Built for a real use case: helping an interior design and construction team check regulations quickly without searching long PDFs.
 
-> Status: Week 2 of 4. RAG pipeline, evaluation script, FastAPI endpoint and Dockerfile are in place. Cloud deployment and a web page are next.
+**Live demo:** https://buildregs-849605359478.europe-west1.run.app (type a question or pick a measurement from the drawing). The first request can be slow while the service starts. It runs on the Gemini free tier, so it may be unavailable if the daily limit is used up.
+
+It covers six documents: Approved Documents B, L and M, volumes 1 and 2 of each (3,235 text chunks).
 
 ## How it works
 
 ```
-PDFs ──► ingest.py ──► chunks (doc + page) ──► store.py ──► Gemini embeddings ──► Chroma vector DB
-                                                                                       │
-question ──► ask.py ──► embed question ──► top 5 similar chunks ──► Gemini answers ONLY from them, with [citations]
+PDFs ──► ingest.py ──► chunks (doc + page) ──► store.py ──► local embeddings ──► Chroma vector DB
+                                                                                      │
+question ──► ask.py ──► embed question ──► top 8 similar chunks ──► Gemini answers ONLY from them, with [citations]
 ```
 
 **Retrieval-augmented generation (RAG):** the model only sees the retrieved passages, so every answer can be traced to a document and page, and it is told to say "I can't find this" instead of guessing.
 
 ## Tech
 
-Python · Gemini API (embeddings + generation) · Chroma (vector database) · FastAPI · Docker · pypdf · pytest
+Python · Gemini 2.5 Flash (answers) · all-MiniLM-L6-v2 (local embeddings) · Chroma (vector database) · FastAPI · Docker · Google Cloud Run · pypdf · pytest
 
 ## Setup (Windows)
 
@@ -43,7 +45,7 @@ python -m buildregs.ingest        # PDFs -> chunks
 python -m buildregs.store         # chunks -> embeddings -> vector DB
 python -m buildregs.ask "What is the minimum width of an escape stair?"
 python -m buildregs.evaluate      # scores the assistant on eval/questions.csv
-uvicorn buildregs.api:app --reload  # API, then open http://127.0.0.1:8000/docs
+uvicorn buildregs.api:app --reload  # web page at http://127.0.0.1:8000, API docs at /docs
 pytest                            # tests (no API key needed)
 ```
 
@@ -58,17 +60,27 @@ docker run -p 8080:8080 --env-file .env buildregs
 
 The API key is passed at run time with `--env-file`. It is never copied into the image.
 
+## Deployment (Google Cloud Run)
+
+The service runs on Cloud Run with 1 GiB of memory and at most one instance. The Gemini key is stored in Secret Manager. Build the vector store first, then:
+
+```powershell
+gcloud run deploy buildregs --source . --region europe-west1 --memory 1Gi --max-instances 1 --allow-unauthenticated "--set-secrets=GEMINI_API_KEY=gemini-api-key:latest"
+```
+
+`.gcloudignore` controls what is uploaded: the vector store is included, `.env` is not. Package versions are pinned because an unpinned build picked up `tokenizers` 1.0, which does not work with `chromadb` 1.5.9.
+
 ## Roadmap
 
 - [x] PDF ingestion with page-aware chunking
-- [x] Gemini embeddings + Chroma vector store
+- [x] Local embeddings + Chroma vector store
 - [x] Grounded answers with citations and "can't find" fallback
 - [x] Evaluation script: retrieval hit rate, answer accuracy (LLM-as-judge) and refusal accuracy
 - [x] Audited benchmark v2: 25 answerable questions and five refusal controls
 - [x] FastAPI endpoint with request validation
 - [x] Dockerfile
-- [ ] Deploy to Google Cloud Run
-- [ ] Simple web page
+- [x] Deployed to Google Cloud Run
+- [x] Web page with clickable sources
 
 ## Results
 
@@ -88,6 +100,7 @@ Both runs correctly refused all five out-of-scope questions (5/5, 100%). Retriev
 The runs used vector retrieval, local embeddings and Gemini 2.5 Flash for answer generation and judging. The only configuration difference was TOP_K, set to 5 and 8. The repository `.env` had no TOP_K entry during these runs.
 
 The benchmark reflects the supplied PDF editions, including editions from different publication years. These measurements are specific to that corpus and are not advice on which regulations apply to a current building project. The original answer key is preserved as `eval/questions_v1_original.csv`. Pre-audit results remain in `eval/results_v1_original.csv` and the original top-5/top-8 vector runs in `eval/results_vector_top5.csv` and `eval/results_vector_top8.csv`.
+
 ## Disclaimer
 
 Answers are guidance only, not legal or professional advice. Always check the official documents.
